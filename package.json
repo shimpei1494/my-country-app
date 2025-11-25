@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
+    "dev": "vite --mode dd",
+    "build": "tsc -b && vite build --mode us",
     "lint": "eslint .",
     "preview": "vite preview"
   },

@@ -1,0 +1,9 @@
+/// <reference types="vite/client" />
+
+interface ImportMetaEnv {
+  readonly VITE_COUNTRY?: string;
+}
+
+interface ImportMeta {
+  readonly env: ImportMetaEnv;
+}
