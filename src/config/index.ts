@@ -1,8 +1,7 @@
 // src/config/index.ts
-import { COUNTRY } from "../env";
-import { getCountryConfig } from "./countryConfig";
+import { activeConfig } from "./countryConfig";
 
-export const countryConfig = getCountryConfig(COUNTRY);
+export const countryConfig = activeConfig;
 
 // よく使うものをショートカットとしてエクスポートしておくと便利
 export const labels = countryConfig.labels;
